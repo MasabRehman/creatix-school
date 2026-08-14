@@ -1,0 +1,7 @@
+# Large archive file
+my-archiving-session.wacz
+
+# OS / IDE generated files
+.DS_Store
+Thumbs.db
+*.log

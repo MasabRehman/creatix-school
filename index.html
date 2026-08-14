@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creatix School | Empowering Leaders, Shaping Tomorrow</title>
+  <meta name="description" content="Creatix School is a premier independent academy offering innovative Early Learning, Junior, and Senior School education with world-class STEM, Arts, and Wellbeing pathways.">
+  <meta name="keywords" content="Creatix School, STEM education, independent school, early learning, senior high school, leadership, academic excellence">
+  
+  <!-- Google Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. Top Utility Bar
+       ========================================================================== -->
+  <div class="top-utility-bar">
+    <div class="container">
+      <div class="utility-announcement">
+        <span class="badge-pill">ENROLMENTS OPEN</span>
+        <span>Applications for 2026/2027 entry are now open. Limited places available.</span>
+      </div>
+      <div class="utility-links">
+        <a href="#term-dates"><i class="fa-regular fa-calendar"></i> Term Dates</a>
+        <a href="#parent-portal"><i class="fa-solid fa-user-graduate"></i> Parent Portal</a>
+        <a href="tel:+61388088888"><i class="fa-solid fa-phone"></i> +61 3 8808 8888</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       2. Sticky Navigation Header
+       ========================================================================== -->
+  <header class="main-header">
+    <div class="container header-container">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" id="brand-logo-link">
+        <img src="assets/images/creatix_logo.png" alt="Creatix School Logo">
+        <div class="brand-text">
+          <span class="brand-name">CREATIX <span>SCHOOL</span></span>
+          <span class="brand-tagline">ACADEMY OF EXCELLENCE</span>
+        </div>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#about" class="nav-link">Our School <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#welcome">Principal's Welcome <small>Our vision & leadership philosophy</small></a></li>
+              <li><a href="#wellbeing">Student Wellbeing <small>Care that underpins all learning</small></a></li>
+              <li><a href="#campus">Campus & Facilities <small>High-tech labs & creative studios</small></a></li>
+              <li><a href="#governance">Leadership & Governance <small>Board & educational direction</small></a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#programs" class="nav-link">Learning & Pathways <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#programs" data-tab="tab-elc">Early Learning Centre <small>Ages 3 & 4 play-based inquiry</small></a></li>
+              <li><a href="#programs" data-tab="tab-junior">Junior School <small>Prep to Year 6 foundations</small></a></li>
+              <li><a href="#programs" data-tab="tab-senior">Senior School <small>Years 7 to 12 ATAR pathways</small></a></li>
+              <li><a href="#programs" data-tab="tab-stem">Creatix STEM & Arts Lab <small>Robotics, AI & design thinking</small></a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#co-curricular" class="nav-link">Co-Curricular <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#co-curricular">STEM & Robotics Academy <small>F1 in Schools & coding</small></a></li>
+              <li><a href="#co-curricular">Performing Arts & Music <small>Orchestra, choir & stage drama</small></a></li>
+              <li><a href="#co-curricular">Athletics & Outdoor Quest <small>Sports leagues & wilderness camps</small></a></li>
+              <li><a href="#co-curricular">Duke of Edinburgh <small>International award & service</small></a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#admissions" class="nav-link">Admissions <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#" data-modal-target="apply-modal">Apply to Enrol <small>Submit online application</small></a></li>
+              <li><a href="#" data-modal-target="fee-modal">Fees & Scholarships <small>Interactive fee estimator</small></a></li>
+              <li><a href="#" data-modal-target="tour-modal">Book a Campus Tour <small>Visit our state-of-the-art campus</small></a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#news" class="nav-link">News & Stories</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button class="search-trigger" id="open-search-btn" data-modal-target="search-modal" title="Search website">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="btn btn-secondary" data-modal-target="fee-modal" id="fee-calc-btn">
+          <i class="fa-solid fa-calculator"></i> Fee Calculator
+        </button>
+        <button class="btn btn-primary" data-modal-target="apply-modal" id="apply-now-btn">
+          Apply Now <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button class="mobile-toggle" id="mobile-menu-toggle">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         3. Hero Section
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <img src="assets/images/creatix_hero.jpg" alt="Creatix School Campus" class="hero-bg-overlay">
+      <div class="hero-gradient-overlay"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-sparkles"></i> Pioneering Modern Education & Leadership
+          </div>
+          <h1 class="hero-title">
+            We don't just teach the future; <span>we build it.</span>
+          </h1>
+          <p class="hero-description">
+            Discover an extraordinary education at Creatix School. We empower curious minds from Early Learning to Year 12 to innovate, lead with courage, and shape a dynamic world.
+          </p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary" data-modal-target="apply-modal" id="hero-apply-btn">
+              Start Application <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="btn btn-secondary" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);" data-modal-target="tour-modal" id="hero-tour-btn">
+              <i class="fa-solid fa-play"></i> Virtual Campus Tour
+            </button>
+          </div>
+        </div>
+
+        <!-- Floating Feature Highlight Card -->
+        <div class="hero-feature-card">
+          <div class="hero-card-title">
+            <i class="fa-solid fa-trophy"></i> Academic Excellence & Innovation
+          </div>
+          <p style="font-size: 0.92rem; color: #CBD5E1;">
+            Consistently ranked among Victoria's top independent academies for STEM results, university pathways, and creative arts leadership.
+          </p>
+          <div class="hero-card-stats">
+            <div>
+              <div class="hero-stat-num">99.4</div>
+              <div class="hero-stat-label">Top ATAR Score</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">100%</div>
+              <div class="hero-stat-label">Uni Placement</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. Key Stats Bar Section
+         ========================================================================== -->
+    <div class="container">
+      <section class="stats-section">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value" data-target="99.4">0</div>
+            <div class="stat-title">Top Academic ATAR</div>
+            <div class="stat-desc">Consistently leading Victoria performance</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-target="1" data-prefix="1:" data-suffix="8">0</div>
+            <div class="stat-title">Teacher Ratio</div>
+            <div class="stat-desc">Personalized care & mentorship</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-target="45" data-suffix="+">0</div>
+            <div class="stat-title">STEM & Arts Clubs</div>
+            <div class="stat-desc">Robotics, drama, music & sports</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-target="100" data-suffix="%">0</div>
+            <div class="stat-title">Tertiary Pathways</div>
+            <div class="stat-desc">Global & Australian university entry</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==========================================================================
+         5. Principal's Welcome & Philosophy
+         ========================================================================== -->
+    <section class="welcome-section" id="welcome">
+      <div class="container welcome-grid">
+        <div class="welcome-image-wrapper">
+          <img src="assets/images/img_88.webp" alt="Creatix School Students & Mentors" class="welcome-img">
+          <div class="welcome-experience-badge">
+            <div class="welcome-badge-num">100+</div>
+            <div class="welcome-badge-text">Years of<br>Excellence</div>
+          </div>
+        </div>
+
+        <div class="welcome-text-content">
+          <span class="section-label">Welcome to Creatix School</span>
+          <h2 class="section-title">Nurturing Confident, Grounded & Inspired Leaders</h2>
+          
+          <p>
+            At Creatix School, we believe that education is about unlocking potential, cultivating curiosity, and nurturing character. Our students flourish academically, socially, and personally — stepping into the world with confidence and purpose.
+          </p>
+
+          <div class="quote-box">
+            "What makes me most proud is seeing Creatix students grow into kind, creative, and courageous young adults — ready to embrace challenges with optimism and leadership."
+          </div>
+
+          <p>
+            Our holistic curriculum combines rigorous academic pathways with groundbreaking STEM extension, creative arts, and a research-backed wellbeing framework. Every student is known, supported, and empowered to excel.
+          </p>
+
+          <div class="principal-signature">
+            <div>
+              <div class="principal-name">Dr. Elena Vance</div>
+              <div class="principal-role">Head of School & Executive Principal</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. Tabbed Learning Programs Explorer
+         ========================================================================== -->
+    <section class="programs-section" id="programs">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-label">Educational Journey</span>
+          <h2 class="section-title">Learning Pathways at Creatix</h2>
+          <p style="color: var(--color-text-muted);">
+            From foundational early learning through senior high school graduation, our inquiry-driven approach sparks a lifelong passion for discovery.
+          </p>
+
+          <div class="tabs-container" style="margin-top: 2rem;">
+            <button class="tab-btn active" data-tab="tab-elc">Early Learning (3 & 4 Yrs)</button>
+            <button class="tab-btn" data-tab="tab-junior">Junior School (Prep-Yr 6)</button>
+            <button class="tab-btn" data-tab="tab-senior">Senior School (Yr 7-12)</button>
+            <button class="tab-btn" data-tab="tab-stem">Creatix STEM Academy</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: ELC -->
+        <div class="tab-content active" id="tab-elc">
+          <div class="program-card-grid">
+            <img src="assets/images/img_76.webp" alt="Early Learning Program" class="program-img">
+            <div class="program-details">
+              <h3>Early Learning Centre (Ages 3 & 4)</h3>
+              <p>
+                Our Reggio Emilia-inspired Early Learning program fosters natural curiosity, creativity, and social resilience in a warm, collaborative environment.
+              </p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> Play-based Inquiry Learning</li>
+                <li><i class="fa-solid fa-check"></i> Specialist Music & Movement</li>
+                <li><i class="fa-solid fa-check"></i> Nature & Garden Discovery</li>
+                <li><i class="fa-solid fa-check"></i> Co-educational Early Years</li>
+              </ul>
+              <button class="btn btn-primary" data-modal-target="tour-modal">Tour ELC Facility</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Junior School -->
+        <div class="tab-content" id="tab-junior">
+          <div class="program-card-grid">
+            <img src="assets/images/img_92.webp" alt="Junior School Learning" class="program-img">
+            <div class="program-details">
+              <h3>Junior School (Prep to Year 6)</h3>
+              <p>
+                Foundational excellence in literacy, numeracy, science, and the arts. Students develop core character values of courage, respect, and collaborative leadership.
+              </p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> Foundational STEM & Coding</li>
+                <li><i class="fa-solid fa-check"></i> Student Leadership Portfolios</li>
+                <li><i class="fa-solid fa-check"></i> Instrumental Music Program</li>
+                <li><i class="fa-solid fa-check"></i> Integrated Outdoor Education</li>
+              </ul>
+              <button class="btn btn-primary" data-modal-target="apply-modal">Apply for Junior Entry</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Senior School -->
+        <div class="tab-content" id="tab-senior">
+          <div class="program-card-grid">
+            <img src="assets/images/img_80.webp" alt="Senior High School" class="program-img">
+            <div class="program-details">
+              <h3>Senior High School (Years 7 to 12)</h3>
+              <p>
+                Academic extension, tailored VCE and global pre-university pathways, career mentorship, and dedicated tertiary counselling for Australian & Ivy League entry.
+              </p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> Advanced Placement & VCE</li>
+                <li><i class="fa-solid fa-check"></i> 1-on-1 University Mentorship</li>
+                <li><i class="fa-solid fa-check"></i> Harvard & Global Exchange</li>
+                <li><i class="fa-solid fa-check"></i> Peer Support & Leadership</li>
+              </ul>
+              <button class="btn btn-primary" data-modal-target="apply-modal">Apply for Senior Entry</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: STEM Academy -->
+        <div class="tab-content" id="tab-stem">
+          <div class="program-card-grid">
+            <img src="assets/images/img_74.webp" alt="Creatix STEM Academy" class="program-img">
+            <div class="program-details">
+              <h3>Creatix STEM & Innovation Academy</h3>
+              <p>
+                Cutting-edge robotics, 3D additive manufacturing, AI ethics, and STEM Racing selection events. Preparing students to solve real-world engineering challenges.
+              </p>
+              <ul class="program-features">
+                <li><i class="fa-solid fa-check"></i> STEM Racing & Formula League</li>
+                <li><i class="fa-solid fa-check"></i> AI & Data Science Labs</li>
+                <li><i class="fa-solid fa-check"></i> 3D CAD & Prototyping</li>
+                <li><i class="fa-solid fa-check"></i> National Competition Teams</li>
+              </ul>
+              <button class="btn btn-gold" data-modal-target="tour-modal">Explore STEM Hub</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. Wellbeing & Leadership Pillars Section
+         ========================================================================== -->
+    <section class="pillars-section" id="wellbeing">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-label">Whole-Person Growth</span>
+          <h2 class="section-title">The Four Pillars of Creatix</h2>
+          <p style="color: var(--color-text-muted);">
+            Empowering students with emotional intelligence, resilience, and global perspective.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h4>Care & Wellbeing</h4>
+            <p>
+              Proactive mental health framework ensuring every student feels heard, valued, and resilient in every environment.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <i class="fa-solid fa-lightbulb"></i>
+            </div>
+            <h4>Enrichment & Extension</h4>
+            <p>
+              Tailored learning extension that stretches high-ability students through research projects and national challenges.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <i class="fa-solid fa-compass"></i>
+            </div>
+            <h4>Leadership Identity</h4>
+            <p>
+              Junior and Senior leadership roles, Peer Support training, and active participation in student councils.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <i class="fa-solid fa-earth-americas"></i>
+            </div>
+            <h4>Global Citizenship</h4>
+            <p>
+              Duke of Edinburgh Awards, community service partnerships in Timor L'este, and global university preparation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         8. Campus & Facilities Showcase
+         ========================================================================== -->
+    <section class="campus-section" id="campus">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-label" style="color: var(--color-cyan);">World-Class Infrastructure</span>
+          <h2 class="section-title">Explore Our State-of-the-Art Campus</h2>
+          <p style="color: #94A3B8;">
+            Designed to inspire collaborative learning, artistic expression, and athletic excellence.
+          </p>
+        </div>
+
+        <div class="campus-grid">
+          <div class="campus-card" data-modal-target="tour-modal">
+            <img src="assets/images/img_84.webp" alt="Innovation & Science Hub">
+            <div class="campus-card-overlay">
+              <span class="campus-card-tag">STEM & Science</span>
+              <h3 class="campus-card-title">Innovation & Robotics Center</h3>
+            </div>
+          </div>
+
+          <div class="campus-card" data-modal-target="tour-modal">
+            <img src="assets/images/img_82.webp" alt="Performing Arts Center">
+            <div class="campus-card-overlay">
+              <span class="campus-card-tag">Creative Arts</span>
+              <h3 class="campus-card-title">Performing Arts Pavilion</h3>
+            </div>
+          </div>
+
+          <div class="campus-card" data-modal-target="tour-modal">
+            <img src="assets/images/img_90.webp" alt="Sports & Wellness Center">
+            <div class="campus-card-overlay">
+              <span class="campus-card-tag">Athletics</span>
+              <h3 class="campus-card-title">Aquatics & Sports Complex</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         9. News & Events Filterable Showcase
+         ========================================================================== -->
+    <section class="news-section" id="news">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-label">Life at Creatix</span>
+          <h2 class="section-title">Latest News & Student Stories</h2>
+          <p style="color: var(--color-text-muted);">
+            Celebrating student achievements, community events, and creative endeavors.
+          </p>
+        </div>
+
+        <div class="news-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Stories</button>
+          <button class="filter-btn" data-filter="stem">STEM & Tech</button>
+          <button class="filter-btn" data-filter="arts">Arts & Drama</button>
+          <button class="filter-btn" data-filter="academic">Academic Excellence</button>
+        </div>
+
+        <div class="news-grid">
+          <!-- Card 1 -->
+          <article class="news-card" data-category="stem">
+            <img src="assets/images/img_78.webp" alt="STEM Racing" class="news-img">
+            <div class="news-body">
+              <div class="news-meta">
+                <span class="news-tag">STEM & Tech</span>
+                <span>• Aug 12, 2026</span>
+              </div>
+              <h3 class="news-title">Creatix STEM Racing Team Qualifies for National Finals</h3>
+              <p class="news-snippet">
+                Year 9 students put months of engineering, 3D CAD design thinking, and aerodynamics to the test in the selection event.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="news-card" data-category="arts">
+            <img src="assets/images/img_86.webp" alt="Drama Production" class="news-img">
+            <div class="news-body">
+              <div class="news-meta">
+                <span class="news-tag">Arts & Drama</span>
+                <span>• Jul 28, 2026</span>
+              </div>
+              <h3 class="news-title">Stage Musical Production Celebrates 70 Years of Community</h3>
+              <p class="news-snippet">
+                A starring role in Legally Blonde Jr. became a triumphant celebration of school family, talent, and performing arts.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="news-card" data-category="academic">
+            <img src="assets/images/img_94.webp" alt="Academic Achievements" class="news-img">
+            <div class="news-body">
+              <div class="news-meta">
+                <span class="news-tag">Academic Excellence</span>
+                <span>• Jun 18, 2026</span>
+              </div>
+              <h3 class="news-title">Student Selected for Harvard University Summer Leadership Program</h3>
+              <p class="news-snippet">
+                Year 10 student Anna represented Creatix at the FPS Finals in the United States and joined Harvard's international youth summit.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         10. Interactive Callout CTA Banner
+         ========================================================================== -->
+    <section class="cta-banner-section">
+      <div class="container cta-content">
+        <h2>Ready to Begin Your Journey at Creatix?</h2>
+        <p>
+          Discover why families trust Creatix School for an inspiring, world-class education. Book a personal tour or calculate tuition fees online.
+        </p>
+        <div class="cta-buttons">
+          <button class="btn btn-gold" data-modal-target="apply-modal">Apply Online</button>
+          <button class="btn btn-secondary" style="background: rgba(255,255,255,0.2); color: white; border-color: transparent;" data-modal-target="fee-modal">
+            Calculate Fees
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       11. Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>CREATIX SCHOOL</h3>
+          <p>
+            Leading independent academy empowering students from Early Learning to Year 12 with academic excellence, STEM innovation, and compassionate leadership.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Our School</h4>
+          <ul class="footer-links">
+            <li><a href="#welcome">Principal's Welcome</a></li>
+            <li><a href="#wellbeing">Student Wellbeing</a></li>
+            <li><a href="#campus">Campus Facilities</a></li>
+            <li><a href="#governance">Governance & Staff</a></li>
+            <li><a href="#careers">Employment Opportunities</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Learning & Programs</h4>
+          <ul class="footer-links">
+            <li><a href="#programs">Early Learning (3 & 4 Yrs)</a></li>
+            <li><a href="#programs">Junior School (Prep-Yr 6)</a></li>
+            <li><a href="#programs">Senior High (Yr 7-12)</a></li>
+            <li><a href="#programs">Creatix STEM Academy</a></li>
+            <li><a href="#co-curricular">Co-Curricular Clubs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Contact & Visit</h4>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-location-dot" style="color: var(--color-cyan);"></i> 10-16 Ranfurlie Cres, Glen Iris VIC</li>
+            <li><i class="fa-solid fa-phone" style="color: var(--color-cyan);"></i> +61 3 8808 8888</li>
+            <li><i class="fa-solid fa-envelope" style="color: var(--color-cyan);"></i> admissions@creatix.edu.au</li>
+            <li style="margin-top: 0.5rem;"><a href="#" data-modal-target="tour-modal" style="color: var(--color-gold); font-weight: 700;">Book a Tour →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-ack">
+        Creatix School acknowledges the Traditional Owners of the land on which we work and learn, the Boonwurrung/Bunurong and Wurundjeri Woi Wurrung peoples of the Eastern Kulin Nation. We pay our respects to Elders past, present, and emerging.
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Creatix School. All Rights Reserved.</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a>
+          <a href="#sitemap">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL 1: Enrolment Application Form Modal
+       ========================================================================== -->
+  <div class="modal-overlay" id="apply-modal">
+    <div class="modal-card">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h2 class="modal-title">Enrolment Application</h2>
+      <p class="modal-subtitle">Begin your child's educational journey at Creatix School.</p>
+
+      <form id="apply-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Parent / Guardian Name *</label>
+            <input type="text" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address *</label>
+            <input type="email" class="form-input" placeholder="sarah@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Phone Number *</label>
+            <input type="tel" class="form-input" placeholder="+61 400 000 000" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Entry Year Level *</label>
+            <select class="form-select" required>
+              <option value="">Select Entry Level</option>
+              <option value="elc3">Early Learning (3 Years)</option>
+              <option value="elc4">Early Learning (4 Years)</option>
+              <option value="prep">Prep / Kindergarten</option>
+              <option value="junior">Junior School (Years 1-6)</option>
+              <option value="middle">Middle School (Years 7-9)</option>
+              <option value="senior">Senior High (Years 10-12)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Proposed Entry Year *</label>
+            <select class="form-select" required>
+              <option value="2026">2026 Entry</option>
+              <option value="2027">2027 Entry</option>
+              <option value="2028">2028 Entry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Student Full Name *</label>
+            <input type="text" class="form-input" placeholder="Student's name" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Key Student Interests / Notes</label>
+          <textarea class="form-textarea" rows="3" placeholder="Tell us about your child's interests (STEM, Music, Sports, Arts)..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+          Submit Application Request <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 2: Interactive Fee Estimator & Scholarship Calculator
+       ========================================================================== -->
+  <div class="modal-overlay" id="fee-modal">
+    <div class="modal-card">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h2 class="modal-title"><i class="fa-solid fa-calculator" style="color: var(--color-indigo);"></i> Tuition Fee & Scholarship Calculator</h2>
+      <p class="modal-subtitle">Estimate annual tuition and explore available discounts.</p>
+
+      <div class="form-group">
+        <label class="form-label">Select Grade / Year Level</label>
+        <select class="form-select" id="calc-grade">
+          <option value="elc">Early Learning Centre ($18,500/yr)</option>
+          <option value="junior">Junior School Prep - Year 6 ($24,000/yr)</option>
+          <option value="middle">Middle School Years 7 - 9 ($29,500/yr)</option>
+          <option value="senior">Senior School Years 10 - 12 ($34,500/yr)</option>
+        </select>
+      </div>
+
+      <div class="form-row" style="margin-top: 1rem;">
+        <div class="form-group">
+          <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; font-size: 0.9rem;">
+            <input type="checkbox" id="calc-boarding"> Full Boarding Facility (+$16,000)
+          </label>
+        </div>
+        <div class="form-group">
+          <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; font-size: 0.9rem;">
+            <input type="checkbox" id="calc-sibling"> Sibling Discount (10% Off)
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group" style="margin-top: 1.2rem;">
+        <label class="form-label">Scholarship / Merit Remission Percentage: <strong id="scholarship-val" style="color: var(--color-indigo);">0%</strong></label>
+        <input type="range" id="calc-scholarship" min="0" max="75" step="5" value="0" style="width: 100%; accent-color: var(--color-indigo);">
+      </div>
+
+      <div class="calc-result-box">
+        <div style="font-size: 0.85rem; text-transform: uppercase; color: #94A3B8; letter-spacing: 0.5px;">Estimated Annual Fee</div>
+        <div class="calc-total" id="calc-total-display">$24,000 / year</div>
+        <div style="font-size: 0.78rem; color: #94A3B8; margin-top: 0.4rem;">*Includes tuition, technology levy, and core co-curricular activities.</div>
+      </div>
+
+      <button class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;" data-modal-target="apply-modal">
+        Apply for Scholarship / Admission
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 3: Global Real-Time Search Modal
+       ========================================================================== -->
+  <div class="modal-overlay" id="search-modal">
+    <div class="modal-card" style="max-width: 700px;">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h2 class="modal-title"><i class="fa-solid fa-magnifying-glass" style="color: var(--color-cyan);"></i> Search Creatix School</h2>
+      
+      <input type="text" class="form-input search-input-large" id="search-modal-input" placeholder="Type to search (e.g. STEM, Fees, ELC, Tour)..." autofocus>
+
+      <ul class="search-results-list" id="search-results">
+        <li style="color: #94A3B8; text-align: center; padding: 1rem;">Type a keyword to search Creatix School...</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 4: Campus Tour Modal
+       ========================================================================== -->
+  <div class="modal-overlay" id="tour-modal">
+    <div class="modal-card" style="max-width: 800px;">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h2 class="modal-title">Book a Campus Tour & Experience</h2>
+      <p class="modal-subtitle">Join us for a guided walkthrough of Creatix School facilities and meet our faculty.</p>
+
+      <div style="margin-bottom: 1.5rem; border-radius: var(--radius-md); overflow: hidden; height: 260px; background: #0F172A; display: flex; align-items: center; justify-content: center; position: relative;">
+        <img src="assets/images/creatix_hero.jpg" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">
+        <div style="position: absolute; text-align: center; color: white;">
+          <i class="fa-solid fa-circle-play" style="font-size: 3.5rem; color: var(--color-cyan); cursor: pointer;"></i>
+          <p style="margin-top: 0.5rem; font-weight: 700;">Watch 360° Virtual Tour Video</p>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Select Tour Date</label>
+          <input type="date" class="form-input" value="2026-08-25">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Preferred Time Slot</label>
+          <select class="form-select">
+            <option>Morning Tour (9:30 AM)</option>
+            <option>Afternoon Tour (1:30 PM)</option>
+            <option>Twilight Session (5:00 PM)</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn btn-gold" style="width: 100%; margin-top: 1rem;" onclick="document.getElementById('tour-modal').classList.remove('active'); document.body.style.overflow=''; window.showToast ? showToast('Tour Booked!', 'We look forward to welcoming you to Creatix School.') : alert('Tour Booked!');">
+        Confirm Tour Booking <i class="fa-solid fa-calendar-check"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
